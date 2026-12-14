@@ -14,6 +14,7 @@ Software Developer at CapregSoft (Private) Limited in Wah Cantt, Pakistan. I bui
 
 ## Featured projects
 
+- [CareerTwin AI (UET Hackathon)](https://github.com/Ahmeds-Library/UET-Hackathon): AI powered career preparation with resume analysis, live voice interviews with automatic answer detection, performance scoring, and a real time Job Radar pulling live jobs from 12 sources. Built with React, TypeScript, Supabase and Gemini, and deployed live on Vercel.
 - [Flow Connector](https://github.com/Ahmeds-Library/flow-connector-extension): a Chrome extension that turns Google Flow into an AI filmmaking studio, with batch image and video generation, seed lock, a job queue and an agent bridge so AI coding agents can generate for you. Zero API fees.
 - [Go JWT API](https://github.com/Ahmeds-Library/Go-Jwt-main): a production-style JWT authentication API in Go, with Gin, PostgreSQL, Swagger docs and Docker, in a layered package structure.
 - [Chat App](https://github.com/Ahmeds-Library/Chat-App): real-time chat built as microservices, a Go REST API plus a separate Go WebSocket service plus a React front end, with Docker Compose and Kubernetes manifests.
@@ -35,7 +36,7 @@ Software Developer at CapregSoft (Private) Limited in Wah Cantt, Pakistan. I bui
 
 - Programmer at CapregSoft since March 2025
 - Founder of Mr Candle Light, my own candle brand
-- Studying BS Computer Science / Software Engineering (2025 to 2029)
+- Studying BS Computer Science (2025 to 2029)
 - Building the Android version of Attendee, a student attendance app
 
 ## Open to work
